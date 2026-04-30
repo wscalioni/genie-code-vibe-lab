@@ -1,0 +1,31 @@
+port_id,port_code,port_name,country,region,max_vessel_teu
+PRT001,NZAKL,Auckland,New Zealand,Oceania,8500
+PRT002,NZTRG,Tauranga,New Zealand,Oceania,11000
+PRT003,NZLYT,Lyttelton,New Zealand,Oceania,6500
+PRT004,NZNPL,New Plymouth,New Zealand,Oceania,4500
+PRT005,AUSYD,Sydney,Australia,Oceania,14000
+PRT006,AUMEL,Melbourne,Australia,Oceania,14000
+PRT007,AUBNE,Brisbane,Australia,Oceania,14000
+PRT008,SGSIN,Singapore,Singapore,Asia,24000
+PRT009,CNSHA,Shanghai,China,Asia,24000
+PRT010,HKHKG,Hong Kong,Hong Kong,Asia,24000
+PRT011,JPYOK,Yokohama,Japan,Asia,14000
+PRT012,JPTYO,Tokyo,Japan,Asia,14000
+PRT013,KRPUS,Busan,South Korea,Asia,24000
+PRT014,MYPKG,Port Klang,Malaysia,Asia,18000
+PRT015,AEJEA,Jebel Ali,United Arab Emirates,Middle East,18000
+PRT016,SAJUB,Jubail,Saudi Arabia,Middle East,14000
+PRT017,NLRTM,Rotterdam,Netherlands,Europe,24000
+PRT018,DEHAM,Hamburg,Germany,Europe,19000
+PRT019,BEANR,Antwerp,Belgium,Europe,24000
+PRT020,GBFXT,Felixstowe,United Kingdom,Europe,18000
+PRT021,ESVLC,Valencia,Spain,Europe,18000
+PRT022,ITGOA,Genoa,Italy,Europe,14000
+PRT023,USLAX,Los Angeles,United States,Americas,19000
+PRT024,USLGB,Long Beach,United States,Americas,19000
+PRT025,USNYC,New York,United States,Americas,18000
+PRT026,USSAV,Savannah,United States,Americas,16000
+PRT027,USOAK,Oakland,United States,Americas,14000
+PRT028,MXLZC,Lazaro Cardenas,Mexico,Americas,14000
+PRT029,BRSSZ,Santos,Brazil,Americas,14000
+PRT030,CLSAI,San Antonio,Chile,Americas,14000

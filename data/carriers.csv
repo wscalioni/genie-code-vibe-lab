@@ -1,0 +1,13 @@
+carrier_id,carrier_name,country_hq,fleet_size_teu
+CAR001,Maersk Line,Denmark,4300000
+CAR002,MSC,Switzerland,6100000
+CAR003,CMA CGM,France,3800000
+CAR004,Hapag-Lloyd,Germany,2100000
+CAR005,COSCO Shipping,China,3100000
+CAR006,Evergreen Marine,Taiwan,1700000
+CAR007,ONE,Singapore,1900000
+CAR008,Yang Ming,Taiwan,720000
+CAR009,HMM,South Korea,820000
+CAR010,ZIM,Israel,600000
+CAR011,OOCL,Hong Kong,800000
+CAR012,Wan Hai Lines,Taiwan,470000

@@ -1,0 +1,22 @@
+lane_id,lane_name,origin_region,destination_region,typical_transit_days
+LAN001,Oceania - Asia,Oceania,Asia,11
+LAN101,Oceania - Asia Express,Oceania,Asia,8
+LAN002,Asia - Oceania,Asia,Oceania,12
+LAN102,Asia - Oceania Express,Asia,Oceania,9
+LAN003,Oceania - Europe,Oceania,Europe,32
+LAN103,Oceania - Europe Express,Oceania,Europe,29
+LAN004,Europe - Oceania,Europe,Oceania,33
+LAN005,Oceania - Americas,Oceania,Americas,22
+LAN105,Oceania - Americas Express,Oceania,Americas,19
+LAN006,Americas - Oceania,Americas,Oceania,23
+LAN007,Asia - Europe,Asia,Europe,28
+LAN107,Asia - Europe Express,Asia,Europe,25
+LAN008,Europe - Asia,Europe,Asia,29
+LAN009,Asia - Americas,Asia,Americas,18
+LAN109,Asia - Americas Express,Asia,Americas,15
+LAN010,Americas - Asia,Americas,Asia,19
+LAN011,Asia - Middle East,Asia,Middle East,14
+LAN012,Middle East - Asia,Middle East,Asia,15
+LAN013,Europe - Americas,Europe,Americas,12
+LAN014,Americas - Europe,Americas,Europe,13
+LAN015,Oceania - Middle East,Oceania,Middle East,25
